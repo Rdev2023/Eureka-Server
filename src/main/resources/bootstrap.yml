@@ -1,6 +1,6 @@
 spring:
   application:
-    name: DISCOVERY-SERVER
+    name: discovery-server
   cloud:
     config:
       uri: http://localhost:8888
